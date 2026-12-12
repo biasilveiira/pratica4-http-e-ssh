@@ -1,3 +1,4 @@
 *.tmp
 logs/*.log
 backend/.env
+pids/
